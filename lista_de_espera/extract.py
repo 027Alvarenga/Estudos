@@ -1,5 +1,5 @@
 import requests 
-from config import BASE_URL, CONSULTAS
+from config import BASE_URL
 import logging
 
 logger = logging.getLogger(__name__)

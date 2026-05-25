@@ -1,0 +1,16 @@
+id_venda,data_venda,vendedor,produto,categoria,quantidade,preco_unitario,regiao,status
+31,2026-05-21,Ana Souza,Notebook Dell,Informatica,3,3500.00,Sul,Concluido
+32,2026-05-21,Marcos Lima,Monitor LG,Informatica,2,1800.00,Nordeste,Concluido
+33,2026-05-21,Carlos Silva,Smartphone Samsung,Eletronicos,1,2500.00,Sudeste,Concluido
+34,2026-05-21,Juliana Costa,Mouse Logitech,Informatica,6,150.00,Centro-Oeste,Concluido
+35,2026-05-21,Roberto Alves,Cadeira Gamer,Moveis,1,1200.00,Norte,Cancelado
+36,2026-05-21,Ana Souza,SSD Kingston,Informatica,8,300.00,Sul,Concluido
+37,2026-05-21,Marcos Lima,Webcam Logitech,Informatica,3,350.00,Nordeste,Concluido
+38,2026-05-21,Carlos Silva,Tablet Apple,Eletronicos,2,3200.00,Sudeste,Pendente
+39,2026-05-21,Juliana Costa,HD Externo,Informatica,2,400.00,Centro-Oeste,Concluido
+40,2026-05-21,Roberto Alves,Mesa Escritorio,Moveis,1,800.00,Norte,Concluido
+41,2026-05-21,Ana Souza,Headset Sony,Eletronicos,4,400.00,Sul,Concluido
+42,2026-05-21,Marcos Lima,Impressora HP,Informatica,1,900.00,Nordeste,Concluido
+43,2026-05-21,Carlos Silva,Notebook Dell,Informatica,2,3500.00,Sudeste,Concluido
+44,2026-05-21,Juliana Costa,Notebook Dell,Informatica,1,3500.00,Centro-Oeste,Concluido
+44,2026-05-21,Juliana Costa,Notebook Dell,Informatica,1,3500.00,Centro-Oeste,Concluido
